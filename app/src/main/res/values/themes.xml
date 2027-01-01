@@ -1,0 +1,30 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Thing" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">@color/army_mid</item>
+        <item name="colorPrimaryDark">@color/army_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/army_dark</item>
+        <item name="android:statusBarColor">@color/army_dark</item>
+        <item name="android:navigationBarColor">@color/army_dark</item>
+        <item name="android:textColorPrimary">@color/text_light</item>
+        <item name="android:textColorSecondary">@color/khaki</item>
+        <item name="android:textColorHint">@color/khaki_dim</item>
+        <item name="colorControlNormal">@color/khaki</item>
+        <item name="colorControlActivated">@color/accent</item>
+        <item name="colorButtonNormal">@color/army_mid</item>
+        <item name="alertDialogTheme">@style/ThingDialog</item>
+    </style>
+
+    <style name="ThingDialog" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="android:windowBackground">@color/army</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:textColorPrimary">@color/text_light</item>
+        <item name="android:textColorSecondary">@color/khaki</item>
+        <item name="android:textColorHint">@color/khaki_dim</item>
+        <item name="colorControlNormal">@color/khaki</item>
+        <item name="colorControlActivated">@color/accent</item>
+    </style>
+</resources>
+
