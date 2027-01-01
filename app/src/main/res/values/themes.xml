@@ -1,5 +1,4 @@
 
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <style name="Theme.Thing" parent="Theme.AppCompat.NoActionBar">
         <item name="colorPrimary">@color/army_mid</item>
@@ -27,5 +26,6 @@
         <item name="colorControlActivated">@color/accent</item>
     </style>
 </resources>
+
 
 
