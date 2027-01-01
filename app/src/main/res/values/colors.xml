@@ -1,0 +1,12 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="army_dark">#2B3419</color>
+    <color name="army">#3A4523</color>
+    <color name="army_mid">#4B5D32</color>
+    <color name="accent">#9FB35E</color>
+    <color name="khaki">#C2B280</color>
+    <color name="khaki_dim">#8F8764</color>
+    <color name="text_light">#E8EBD8</color>
+</resources>
+
