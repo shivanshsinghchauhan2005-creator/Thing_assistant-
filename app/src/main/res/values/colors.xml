@@ -7,10 +7,13 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="army">#2E3627</color>
     <color name="army_mid">#3F4935</color>
     <color name="army_dark">#20271D</color>
     <color name="accent">#D5B66A</color>
+    <color name="text_light">#F2EFE2</color>
+    <color name="khaki">#C3B091</color>
+    <color name="khaki_dim">#8A7F68</color>
 </resources>
-
 
 
